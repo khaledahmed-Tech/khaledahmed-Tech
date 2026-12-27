@@ -1,51 +1,23 @@
 # Khaled Ahmed
 
-**Product, AI & Technology Transformation Leader**  
-*Strategist. Technologist. Product Builder.*
+**Product. AI & Technology. Strategy to Execution.**
 
-I connect product strategy with technical execution: shaping enterprise platforms, exploring applied AI, and independently building digital products.
+I combine product management and technical experience to shape enterprise products, evaluate intelligent systems and build independently. My work connects customer problems, commercial decisions and engineering trade-offs across applied AI, enterprise technology, platforms and digital transformation.
 
-My experience spans developer platforms, API ecosystems, intelligent decision systems, enterprise transformation, and product leadership. I focus on translating complex technology into useful products, sound architecture, reliable delivery, and measurable outcomes.
+[Professional portfolio](https://khaledahmed.tech/) · [Innovation Lab](https://khaledahmed.tech/innovation/lab/) · [Curiosity Space](https://khaledahmed.tech/perspectives/#curiosity-space) · [LinkedIn](https://www.linkedin.com/in/khaled-ahmed-can/)
 
-**[Explore my professional portfolio](https://khaledahmed.tech)** · **[Connect on LinkedIn](https://www.linkedin.com/in/khaled-ahmed-can/)**
+## Selected public research and technical work
 
----
-
-## What I Work On
-
-| Focus | Questions I explore |
+| Project | What it demonstrates |
 | --- | --- |
-| **Product leadership & strategy** | Which problems matter most? What outcomes should a product create? How do we learn and prioritize? |
-| **AI engineering & intelligent systems** | How do retrieval, workflows, tools, evaluation, policy, and cost controls work together in reliable AI experiences? |
-| **Enterprise & developer platforms** | How can APIs, self-service capabilities, architecture, and governance accelerate developer and business outcomes? |
-| **Independent product building** | How do we translate a product hypothesis into an implemented, tested, and maintainable experience? |
+| [AI Release Engineering Lab](https://github.com/khaledahmed-Tech/ai-release-engineering-lab) · [v1.0.0](https://github.com/khaledahmed-Tech/ai-release-engineering-lab/releases/tag/v1.0.0) | Independent applied research: compare return values, HTTP requests and recorded writes to review AI-assisted code changes. |
+| [Agent Recovery Lab](https://github.com/khaledahmed-Tech/agent-recovery-lab) · [v1.0.0](https://github.com/khaledahmed-Tech/agent-recovery-lab/releases/tag/v1.0.0) | Independent applied research: reproduce timeout and duplicate-write failures, and evaluate request-identity controls in a local experiment. |
+| [AI Evaluation Starter](https://github.com/khaledahmed-Tech/llm-evals-starter) | Executable v0.1 reference implementation for deterministic evaluation and risk-sensitive release gates using synthetic inputs. |
 
-## Selected Public Work
+These projects use bounded experiments or synthetic fixtures, not employer or client data. Their findings are scoped to the published evidence; they do not establish production-wide guarantees.
 
-### [Khaled Ahmed — Digital Identity](https://khaledahmed.tech)
+## Product and technology in practice
 
-My professional website is also a product-building exercise. It brings together executive storytelling, an interactive career intelligence experience, and an AI professional representative. The public experience is available to explore; the underlying engineering repository is private.
+Explore my [professional journey and selected work](https://khaledahmed.tech/about/), [independent product innovation](https://khaledahmed.tech/#work) and [technology for social impact](https://khaledahmed.tech/#social-impact). My portfolio separates professional contributions, independent research, simulations and working products.
 
-### [AI Evaluation Starter](https://github.com/khaledahmed-Tech/llm-evals-starter)
-
-An executable Python reference implementation for offline AI response and tool-trace evaluation. It checks explicit evidence assertions, citation discipline, tool policies, refusal behavior and reported latency/cost budgets. High-risk failures block the release gate independently of the aggregate pass rate.
-
-The examples are synthetic; no live model is called and no production AI accuracy or security guarantee is claimed. The project includes reproducible tests, example reports and documented architecture trade-offs.
-
-I also explore retrieval, agent workflows, APIs and developer platform architecture through independent technical experiments. **A conceptual design is not presented as a production implementation.**
-
-### Product & Technology Perspectives
-
-I write about product strategy, AI, enterprise platforms, architecture, and the engineering trade-offs behind them. Approved public writing is shared through my [portfolio](https://khaledahmed.tech) as it is published.
-
-## How I Approach the Work
-
-- **Strategy before technology:** make the user problem, desired outcome, and operating constraints explicit.
-- **Evidence before claims:** show what was actually built, tested, and learned.
-- **Trade-offs in the open:** explain important product and architectural decisions without disclosing confidential information.
-- **Quality beyond the demo:** evaluate correctness, accessibility, privacy, reliability, security, and cost.
-- **Responsible engineering:** respect intellectual property, third-party licenses, and production release controls.
-
----
-
-**[Portfolio](https://khaledahmed.tech)** · **[LinkedIn](https://www.linkedin.com/in/khaled-ahmed-can/)**
+I welcome [research collaboration and advisory conversations](https://khaledahmed.tech/#contact).
